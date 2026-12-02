@@ -1,8 +1,21 @@
-# TopCoders — Online Judge with On‑Demand Code Sandboxes
+<div align="center">
 
-[![CI](https://github.com/sivaprasad264842/OJ-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/sivaprasad264842/OJ-Project/actions/workflows/ci.yml)
+<img src=".github/assets/banner.svg" alt="TopCoders: an online judge that gives every coder a private, on-demand sandbox" width="100%">
 
-**Live:** [topcoders.online](https://topcoders.online) · **API:** `api.topcoders.online`
+<br>
+
+[![Live site topcoders.online](https://img.shields.io/badge/Live_site_topcoders.online-f5b04a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://topcoders.online)
+[![CI](https://img.shields.io/github/actions/workflow/status/Software-Cookie/TopCoders/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white)](https://github.com/Software-Cookie/TopCoders/actions/workflows/ci.yml)
+![React 19](https://img.shields.io/badge/React_19-3f46b8?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js 22](https://img.shields.io/badge/Node.js_22-3f46b8?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![MongoDB](https://img.shields.io/badge/MongoDB-3f46b8?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![AWS Fargate](https://img.shields.io/badge/AWS_Fargate-3f46b8?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+
+**[Features](#features) · [Architecture](#architecture) · [Highlights](#engineering-highlights) · [Run locally](#run-locally) · [Deploy](#deployment) · [API](#api-overview)**
+
+</div>
+
+<br>
 
 TopCoders is a full-stack competitive-programming platform (in the spirit of LeetCode). Users solve problems in C++, Java, Python or JavaScript in a browser IDE, get judged against hidden test cases, earn stars and badges, discuss problems, compete in monthly hackathons with live standings, and can ask an AI reviewer for hints.
 
@@ -134,6 +147,9 @@ deploy/
 Requires Node 22+ and Docker.
 
 ```bash
+# 0. Get the code
+git clone https://github.com/Software-Cookie/TopCoders.git && cd TopCoders
+
 # 1. Runner (sandbox) container
 cd container && npm ci && npm run docker:build && npm run docker:run
 
@@ -203,3 +219,10 @@ See **[DEPLOYMENT.md](DEPLOYMENT.md)**. Short version:
 - Push standings over WebSockets instead of 30-second polling
 - Problem lists (study plans), bookmarks and solution sharing
 - Infrastructure as code (Terraform / AWS CDK) instead of scripts
+
+
+<div align="center">
+<br>
+<img src=".github/assets/footer.svg" width="100%" alt="">
+<sub>Built by <a href="https://github.com/Software-Cookie">Sivaprasad Pearlapaati</a> · <a href="https://sivaprasad.live">sivaprasad.live</a></sub>
+</div>
